@@ -67,10 +67,10 @@ I got a job in Tech, and am now returning to open source, and becoming a nixpkgs
 ## :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#151](https://github.com/karl-zylinski/odin-c-bindgen/pull/151#issuecomment-7227410718) in [karl-zylinski/odin-c-bindgen](https://github.com/karl-zylinski/odin-c-bindgen)
-2. 💪 Opened PR [#151](https://github.com/karl-zylinski/odin-c-bindgen/pull/151) in [karl-zylinski/odin-c-bindgen](https://github.com/karl-zylinski/odin-c-bindgen)
-3. 🗣 Commented on [#580392](https://github.com/NixOS/nixpkgs/pull/580392#issuecomment-6756252419) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
-4. 🗣 Commented on [#575026](https://github.com/NixOS/nixpkgs/pull/575026#issuecomment-6252475025) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+1. 🎉 Merged PR [#151](https://github.com/karl-zylinski/odin-c-bindgen/pull/151) in [karl-zylinski/odin-c-bindgen](https://github.com/karl-zylinski/odin-c-bindgen)
+2. 🗣 Commented on [#151](https://github.com/karl-zylinski/odin-c-bindgen/pull/151#issuecomment-7227410718) in [karl-zylinski/odin-c-bindgen](https://github.com/karl-zylinski/odin-c-bindgen)
+3. 💪 Opened PR [#151](https://github.com/karl-zylinski/odin-c-bindgen/pull/151) in [karl-zylinski/odin-c-bindgen](https://github.com/karl-zylinski/odin-c-bindgen)
+4. 🗣 Commented on [#580392](https://github.com/NixOS/nixpkgs/pull/580392#issuecomment-6756252419) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 5. 🗣 Commented on [#570758](https://github.com/NixOS/nixpkgs/pull/570758#issuecomment-6010086745) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 <!--END_SECTION:activity-->
 
