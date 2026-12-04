@@ -67,11 +67,11 @@ I got a job in Tech, and am now returning to open source, and becoming a nixpkgs
 ## :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#22](https://github.com/shokado/shokado/issues/22#issuecomment-7362550565) in [shokado/shokado](https://github.com/shokado/shokado)
-2. 🎉 Merged PR [#151](https://github.com/karl-zylinski/odin-c-bindgen/pull/151) in [karl-zylinski/odin-c-bindgen](https://github.com/karl-zylinski/odin-c-bindgen)
-3. 🗣 Commented on [#151](https://github.com/karl-zylinski/odin-c-bindgen/pull/151#issuecomment-7227410718) in [karl-zylinski/odin-c-bindgen](https://github.com/karl-zylinski/odin-c-bindgen)
-4. 💪 Opened PR [#151](https://github.com/karl-zylinski/odin-c-bindgen/pull/151) in [karl-zylinski/odin-c-bindgen](https://github.com/karl-zylinski/odin-c-bindgen)
-5. 🗣 Commented on [#580392](https://github.com/NixOS/nixpkgs/pull/580392#issuecomment-6756252419) in [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
+1. 🗣 Commented on [#7839](https://github.com/odin-lang/Odin/issues/7839#issuecomment-7399025065) in [odin-lang/Odin](https://github.com/odin-lang/Odin)
+2. 🗣 Commented on [#7839](https://github.com/odin-lang/Odin/issues/7839#issuecomment-7396594449) in [odin-lang/Odin](https://github.com/odin-lang/Odin)
+3. 🗣 Commented on [#8739](https://github.com/odin-lang/Odin/pull/8739#issuecomment-7396576856) in [odin-lang/Odin](https://github.com/odin-lang/Odin)
+4. 💪 Opened PR [#8739](https://github.com/odin-lang/Odin/pull/8739) in [odin-lang/Odin](https://github.com/odin-lang/Odin)
+5. 🗣 Commented on [#7839](https://github.com/odin-lang/Odin/issues/7839#issuecomment-7395733882) in [odin-lang/Odin](https://github.com/odin-lang/Odin)
 <!--END_SECTION:activity-->
 
 ## 🔭 Currently working on:
